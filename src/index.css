@@ -1,3 +1,7 @@
+/* src/index.css */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* small helper for app width */
+.app-container { @apply max-w-4xl mx-auto px-4; }

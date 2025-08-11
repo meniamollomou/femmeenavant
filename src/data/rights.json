@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Right to Education",
+    "excerpt": "Access to primary and secondary education for girls.",
+    "details": "Detailed description about laws, programs, resources and local NGOs supporting girls' education in Guinea."
+  },
+  {
+    "id": 2,
+    "title": "Right to Health",
+    "excerpt": "Reproductive and maternal health services.",
+    "details": "Where to find maternal clinics, vaccination programs, and women's health resources."
+  }
+]
